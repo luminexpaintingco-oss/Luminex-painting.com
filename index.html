@@ -92,43 +92,91 @@ fbq('track', 'PageView');
 .gallery-alt{color:#fff;text-underline-offset:4px;font-weight:750}
 @media(max-width:600px){.hero-actions>.btn{width:100%}.hero-help{font-size:13px!important}}
 </style>
-<link rel="stylesheet" href="estimate.css?v=20261004a"><script defer src="estimate.js?v=20261004a"></script></head>
+<link rel="stylesheet" href="estimate.css?v=20261004a"><script defer src="estimate.js?v=20261004a"></script><style>
+/* Trust-first homepage redesign. Scoped to this page, after shared form CSS. */
+header{gap:16px}.nav{gap:17px}.nav .btn{white-space:nowrap}.mobile-menu{display:none}section[id]{scroll-margin-top:95px}
+body .redesigned-hero{display:grid;grid-template-columns:1.02fr .98fr;gap:0;min-height:0;padding:0;background:#071d35;color:#fff;align-items:stretch}
+body .redesigned-hero .hero-copy{width:auto;max-width:760px;margin:0;padding:clamp(42px,6vw,90px) clamp(24px,5.5vw,86px);align-self:center}
+body .redesigned-hero h1{font-size:clamp(42px,5vw,78px);line-height:1.03;margin:16px 0 22px;letter-spacing:-.045em}
+body .redesigned-hero .hero-description{font-size:clamp(16px,1.4vw,19px);line-height:1.7;margin-bottom:22px;max-width:560px}
+.hero-photo{position:relative;min-height:540px;margin:0;overflow:hidden;background:#e1ded5}.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero-photo figcaption{position:absolute;bottom:20px;left:20px;right:auto;max-width:calc(100% - 40px);background:#071d35ed;color:#fff;padding:9px 13px;border-radius:8px;font-size:12px;font-weight:700}
+.photo-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#dac299;margin-right:7px}
+.review-rating{display:inline-flex;align-items:center;gap:12px;text-decoration:none;margin:0 0 25px;color:white}.rating-stars{color:#f5ce83;font-size:24px;letter-spacing:1px;white-space:nowrap}.review-rating strong,.review-rating small{display:block}.review-rating strong{font-size:14px}.review-rating small{color:#d1dce6;font-size:12px}.review-rating:hover strong{text-decoration:underline}
+.primary-cta{gap:10px}.hero-actions .btn{min-height:52px}.hero-help{margin-top:18px!important}.hero-help span{padding:0 3px}
+.trust strong span{color:#74603c;margin-right:3px}.trust div{padding:22px 12px}.trust strong{font-size:15px}
+.section{padding:65px 7%}.section-title{font-size:clamp(36px,4.2vw,58px)}.kicker{color:#79603b}.inspiration .kicker,.lead-copy .eyebrow{color:#dcc8a9}
+.inspiration{background:#f7f4ee;color:#102235}.inspiration p[style]{color:#596572!important}.inspiration .kicker{color:#79603b}.inspiration .gallery-note{color:#596572}.inspiration .gallery-alt{color:#071d35}.inspiration .gallery-actions .btn{background:#071d35;color:#fff;border-color:#071d35}.gallery{grid-template-rows:210px 210px;margin-top:24px}.gallery-prompt{background:#071d35}.additional-work-grid img{aspect-ratio:16/10}.additional-work{margin-top:24px}
+.owner-section{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.owner-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}.owner-name{display:flex;align-items:center;gap:13px;margin-top:24px}.owner-monogram{display:grid;place-items:center;background:#071d35;color:#dfc99f;width:52px;height:52px;border-radius:50%;font:500 30px Georgia,serif}.owner-name strong,.owner-name small{display:block}.owner-name small{color:#596572}.owner-copy{font-size:17px;line-height:1.8;color:#465563}.owner-copy p:first-child{margin-top:0}.owner-contact{font-weight:800;color:#071d35;text-underline-offset:4px}
+.service-illustration{min-height:0}.service-body{padding:24px}.service h3{font-size:26px}.after-request{padding-top:0}.lead-mobile a{white-space:nowrap}
+@media(max-width:1100px){header .nav a:not(.btn){display:none}header .nav{margin-left:auto}.mobile-menu{display:block;position:relative}.mobile-menu summary{cursor:pointer;font-weight:750;font-size:13px;padding:10px 6px;list-style:none}.mobile-menu summary::-webkit-details-marker{display:none}.mobile-menu-links{position:absolute;right:0;top:100%;width:200px;max-height:70vh;overflow:auto;padding:8px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px #071d3520}.mobile-menu-links a{display:block;padding:9px 12px;text-decoration:none;font-size:14px;font-weight:650}}
+@media(max-width:760px){body .redesigned-hero{grid-template-columns:1fr;padding:0}body .redesigned-hero .hero-copy{padding:30px 6% 26px}body .redesigned-hero h1{font-size:clamp(39px,9vw,52px);margin:12px 0 14px}body .redesigned-hero .hero-description{font-size:16px;line-height:1.55;margin-bottom:18px}.hero-photo{min-height:240px;height:clamp(240px,64vw,350px)}.hero-photo figcaption{left:12px;bottom:12px;max-width:calc(100% - 24px);font-size:11px}.review-rating{margin-bottom:17px}.rating-stars{font-size:22px}.hero-actions{gap:9px}.hero-actions .btn{width:100%;min-height:48px;padding:11px 15px}.hero-help{font-size:12px!important;margin-top:14px!important}.hero-help span{padding:0}.section{padding:45px 6%}.owner-grid{grid-template-columns:1fr;gap:20px}.owner-copy{font-size:16px}.gallery{grid-template-columns:1fr;grid-template-rows:300px 210px auto}.gallery figure:first-child{grid-row:auto}.gallery-prompt{padding:24px}.additional-work-grid img{aspect-ratio:5/4}.lead-mobile{grid-template-columns:.75fr .75fr 1.5fr}.lead-mobile a:nth-child(2){background:#fff;color:#071d35;border:1px solid #071d35}.lead-mobile a:last-child{background:#071d35;color:#fff}header{gap:8px}header .logo{max-width:112px}header .btn{padding:10px 12px}.trust div{padding:16px 8px}.trust strong{font-size:14px}.trust div{font-size:12px}.eyebrow{font-size:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+<script>document.addEventListener('click',function(e){var a=e.target.closest('.mobile-menu-links a');if(a){var menu=a.closest('details');if(menu)menu.open=false;}});</script>
+</head>
 <body>
 <header>
   <a href="#top"><img class="logo" src="5B6D6E02-CF5A-4BF4-B012-50A2573D19AD.png" alt="Luminex Painting Co."></a>
   <nav class="nav" aria-label="Primary navigation">
     <a class="home-nav" href="/" aria-current="page">Home</a>
     <a href="#services">Services</a>
-    <a href="#process">Process</a>
+    <a href="#about">About</a>
     <a href="#projects">Our Work</a>
     <a href="#areas">Service Areas</a>
     <a href="#guides">Guides</a>
     <a href="/blog/">Blog</a>
     <a href="/partners.html">Partners</a>
-    <a href="https://calendly.com/tino-luminexpainting/30min" class="btn" target="_blank" rel="noopener noreferrer">Book Free Estimate</a>
+    <a href="#estimate" class="btn">Free Estimate</a>
   </nav>
+  <details class="mobile-menu"><summary aria-label="Open site navigation">Menu</summary><div class="mobile-menu-links"><a href="/">Home</a><a href="#projects">Our Work</a><a href="#about">Meet the Owner</a><a href="#services">Services</a><a href="#process">Process</a><a href="#areas">Service Areas</a><a href="#guides">Guides</a><a href="/blog/">Blog</a><a href="/partners.html">Partners</a></div></details>
 </header>
 
 <main id="top">
-<section class="hero">
+<section class="hero redesigned-hero" aria-labelledby="hero-title">
   <div class="hero-copy">
-    <div class="eyebrow">Interior Painters · Concord & Kannapolis, NC</div>
-    <h1>Interior painters in Concord &amp; Kannapolis, NC.</h1>
-    <p>Luminex Painting Co. focuses on residential interior painting for homeowners in Concord and Kannapolis. Refresh walls, ceilings, trim, baseboards, doors and frames with careful preparation, clean workmanship and a clearly defined project scope.</p>
+    <div class="eyebrow">Locally owned · Concord &amp; Kannapolis, NC</div>
+    <h1 id="hero-title">A fresh look for the home you love.</h1>
+    <p class="hero-description">Professional interior painters in Concord and Kannapolis, NC. From a single bedroom to a whole-home refresh, we bring careful preparation, clean finishes and clear communication to your project.</p>
+    <a class="review-rating" href="https://www.google.com/maps/search/?api=1&amp;query=Luminex%20Painting%20Co%20Kannapolis%20NC" target="_blank" rel="noopener noreferrer" aria-label="Find Luminex Painting Co. on Google Maps, rated five out of five based on one review"><span class="rating-stars" aria-hidden="true">★★★★★</span><span><strong>5.0 on Google</strong><small>Based on 1 customer review</small></span></a>
     <div class="hero-actions">
-      <a class="btn light" href="https://calendly.com/tino-luminexpainting/30min" target="_blank" rel="noopener noreferrer" aria-label="Book a free 30-minute interior painting estimate online">Book a Free Estimate</a>
-      <a class="btn hero-secondary" href="#estimate">Request an Estimate Instead</a>
+      <a class="btn light primary-cta" href="#estimate">Get My Free Estimate <span aria-hidden="true">→</span></a>
+      <a class="btn hero-secondary" href="#projects">See Our Work</a>
     </div>
-    <p class="hero-help">Have questions first? <a href="tel:+17047875727">Call (704) 787-5727</a> · <a href="sms:+17047875727" data-text-cta="hero">Text Us</a> · <a href="#projects">See Our Work</a></p>
-    <div class="hero-note">OUR PRIMARY SERVICE AREAS: CONCORD &amp; KANNAPOLIS</div>
+    <p class="hero-help"><a href="tel:+17047875727">Call (704) 787-5727</a> <span aria-hidden="true">·</span> <a href="sms:+17047875727" data-text-cta="hero">Text us</a> <span aria-hidden="true">·</span> No obligation</p>
   </div>
+  <figure class="hero-photo"><img src="images/luminex-finished-living-room.jpg" alt="Actual finished living room painted by Luminex Painting Co." width="960" height="1280" fetchpriority="high" decoding="async"><figcaption><span class="photo-dot" aria-hidden="true"></span> Actual Luminex project · Finished living room</figcaption></figure>
 </section>
 
 <section class="trust" aria-label="Why homeowners choose Luminex">
-  <div><strong>Insured Business</strong>General liability insurance in place</div>
-  <div><strong>Interior Painting Focus</strong>Walls, ceilings, trim, doors &amp; frames</div>
-  <div><strong>Clear Written Scope</strong>Know what is included before work begins</div>
-  <div><strong>Final Walkthrough</strong>Review the finished work before completion</div>
+  <div><strong><span aria-hidden="true">✓</span> Insured</strong>General liability coverage</div>
+  <div><strong><span aria-hidden="true">✓</span> One-year warranty</strong>Workmanship warranty</div>
+  <div><strong><span aria-hidden="true">✓</span> Written estimates</strong>Clear scope before work starts</div>
+  <div><strong><span aria-hidden="true">✓</span> Locally owned</strong>Concord &amp; Kannapolis</div>
+</section>
+<section class="section inspiration" id="projects">
+  <div class="wrap">
+    <div class="kicker">Actual Luminex Painting Projects</div>
+    <h2 class="section-title">Real rooms. Real work.</h2>
+    <p style="color:#d0dde8;max-width:720px;line-height:1.75">See our actual work, including a finished living room and rooms during preparation. No stock project photos.</p>
+    <div class="gallery">
+      <figure><img src="images/luminex-finished-living-room.jpg" alt="Finished living room with light-colored walls painted by Luminex Painting Co." width="960" height="1280" loading="lazy" decoding="async"><figcaption>Finished living room · Luminex project</figcaption></figure>
+      <figure><img src="images/luminex-painting-preparation.jpg" alt="Interior painting in progress with the floor protected and painting equipment in place" width="960" height="1280" loading="lazy" decoding="async"><figcaption>Preparation on a separate project</figcaption></figure>
+      <div class="gallery-prompt"><h3>Ready to refresh a room?</h3><p>Interior walls, ceilings, trim and doors. Free, 30-minute on-site estimates in Concord and Kannapolis.</p><a href="https://calendly.com/tino-luminexpainting/30min" target="_blank" rel="noopener noreferrer">Book your free estimate →</a></div>
+    </div>
+    <div class="additional-work" aria-label="More painting project preparation photos">
+<h3>More rooms during preparation</h3>
+<div class="additional-work-grid">
+<figure><img src="images/luminex-laundry-before-preparation.jpg" alt="Laundry room before surface preparation, showing wall marks and repair areas" width="900" height="1200" loading="lazy" decoding="async"><figcaption><strong>Laundry room · Before preparation</strong>Existing wall marks and repair areas before painting preparation.</figcaption></figure>
+<figure><img src="images/luminex-room-wall-preparation.jpg" alt="Interior room with taped floor protection and unfinished wall surfaces prepared for painting" width="900" height="1200" loading="lazy" decoding="async"><figcaption><strong>Interior room · Work in progress</strong>Walls and flooring protected during an interior finishing and painting project.</figcaption></figure>
+</div></div><div class="gallery-note">Actual project photos. Preparation and finished work are labeled separately.</div><div class="gallery-actions"><a class="btn light" href="https://calendly.com/tino-luminexpainting/30min" target="_blank" rel="noopener noreferrer">Book a Free Estimate</a><a class="gallery-alt" href="#estimate">Prefer an estimate request? Use our form →</a></div>
+  </div>
+</section>
+<section class="section owner-section" id="about">
+  <div class="wrap owner-grid">
+    <div class="owner-heading"><div class="kicker">A local business, a personal approach</div><h2 class="section-title">Meet the owner.</h2><div class="owner-name"><span class="owner-monogram" aria-hidden="true">L</span><span><strong>Tino</strong><small>Owner, Luminex Painting Co.</small></span></div></div>
+    <div class="owner-copy"><p>Hi, I’m Tino, the owner of Luminex Painting Co. I started Luminex to give homeowners in Concord and Kannapolis a straightforward, personal painting experience. I believe you should know what you’re paying for, who to contact and what to expect before work begins.</p><p>Whether you need one room painted or several, I’d be happy to talk through your project and provide a free estimate.</p><a class="owner-contact" href="sms:+17047875727" data-text-cta="owner">Text Luminex about your project →</a></div>
+  </div>
 </section>
 <section class="section lead-estimate" id="estimate" aria-labelledby="estimate-title">
 <div class="lead-wrap"><div class="lead-copy"><div class="eyebrow">Free Interior Painting Estimate</div>
@@ -144,21 +192,16 @@ fbq('track', 'PageView');
 <input type="hidden" name="_next" value="https://luminexpainting.com/?submitted=true#estimate">
 <input type="hidden" name="Landing Page" value="index.html">
 <div class="lead-trap" aria-hidden="true"><label for="website">Leave this blank</label><input id="website" name="_honey" tabindex="-1" autocomplete="off"></div>
-<h3>Request your free estimate.</h3><p>No obligation. Name, phone, ZIP and how you heard about us are required. Project details are optional.</p>
+<h3>Request your free estimate.</h3><p>No obligation. Just share your name, phone and project ZIP code. Other details are optional.</p>
 <div class="lead-fields"><div class="lead-field"><label for="name">Your name</label><input id="name" name="Name" autocomplete="name" maxlength="100" required></div>
 <div class="lead-field"><label for="phone">Phone number</label><input id="phone" name="Phone" type="tel" autocomplete="tel" minlength="10" maxlength="30" required></div>
 <div class="lead-field full"><label for="zip">Project ZIP code</label><input id="zip" name="ZIP Code" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" title="Enter a 5-digit ZIP code" required></div>
-<div class="lead-field full"><label for="referralSource">How did you hear about us?</label><select id="referralSource" name="How did you hear about us" required><option value="" selected disabled>Select one</option><option value="Google Search / Google Maps">Google Search / Google Maps</option><option value="Yard Sign">Yard Sign</option><option value="Facebook">Facebook</option><option value="TikTok">TikTok</option><option value="Nextdoor">Nextdoor</option><option value="Referral / Friend or Family">Referral / Friend or Family</option><option value="Property Manager / Realtor">Property Manager / Realtor</option><option value="Other">Other</option></select><div class="lead-referral-other" id="referralOtherWrap" hidden><label for="referralOther">Please tell us where</label><input id="referralOther" name="Other referral source" maxlength="120" autocomplete="off"></div></div>
+<div class="lead-field full"><label for="referralSource">How did you hear about us? (optional)</label><select id="referralSource" name="How did you hear about us"><option value="" selected disabled>Select one</option><option value="Google Search / Google Maps">Google Search / Google Maps</option><option value="Yard Sign">Yard Sign</option><option value="Facebook">Facebook</option><option value="TikTok">TikTok</option><option value="Nextdoor">Nextdoor</option><option value="Referral / Friend or Family">Referral / Friend or Family</option><option value="Property Manager / Realtor">Property Manager / Realtor</option><option value="Other">Other</option></select><div class="lead-referral-other" id="referralOtherWrap" hidden><label for="referralOther">Please tell us where</label><input id="referralOther" name="Other referral source" maxlength="120" autocomplete="off"></div></div>
 <div class="lead-field full"><label for="details">What would you like painted? <span style="font-weight:400">(optional)</span></label><textarea id="details" name="Details" maxlength="3000" placeholder="Example: Living room walls, hallway and 2 bedroom ceilings."></textarea></div></div>
 <button type="submit">Request My Free Estimate</button>
 <p class="lead-note">By submitting, you’re asking Luminex to contact you about this project. Your request is emailed directly to Luminex Painting Co.</p></form></div></section>
 
-<section class="section">
-  <div class="wrap intro">
-    <div><div class="kicker">About Luminex Painting Co.</div><h2 class="section-title">Focused on your home. Focused on the details.</h2></div>
-    <div class="intro-copy">Luminex Painting Co. specializes in <strong>residential interior painting in Concord and Kannapolis, North Carolina</strong>. Whether you're refreshing one room or planning a larger interior project, we start by understanding your space and providing a clear written scope. From surface preparation to the final walkthrough, our focus is on clean workmanship and straightforward communication. <a href="#projects">See examples of our work →</a></div>
-  </div>
-</section>
+
 
 <section class="section services" id="services">
   <div class="wrap">
@@ -213,24 +256,7 @@ fbq('track', 'PageView');
   </div>
 </section>
 
-<section class="section inspiration" id="projects">
-  <div class="wrap">
-    <div class="kicker">Actual Luminex Painting Projects</div>
-    <h2 class="section-title">Real rooms. Real work.</h2>
-    <p style="color:#d0dde8;max-width:720px;line-height:1.75">See genuine Luminex projects—from a finished living room to spaces before and during painting preparation. Every photo is labeled so you can tell which stage of the project it shows.</p>
-    <div class="gallery">
-      <figure><img src="images/luminex-finished-living-room.jpg" alt="Finished living room with light-colored walls painted by Luminex Painting Co." width="960" height="1280" loading="lazy" decoding="async"><figcaption>Finished living room · Luminex project</figcaption></figure>
-      <figure><img src="images/luminex-painting-preparation.jpg" alt="Interior painting in progress with the floor protected and painting equipment in place" width="960" height="1280" loading="lazy" decoding="async"><figcaption>Preparation on a separate project</figcaption></figure>
-      <div class="gallery-prompt"><h3>Ready to refresh a room?</h3><p>Interior walls, ceilings, trim and doors. Free, 30-minute on-site estimates in Concord and Kannapolis.</p><a href="https://calendly.com/tino-luminexpainting/30min" target="_blank" rel="noopener noreferrer">Book your free estimate →</a></div>
-    </div>
-    <div class="additional-work" aria-label="More painting project preparation photos">
-<h3>More rooms during preparation</h3>
-<div class="additional-work-grid">
-<figure><img src="images/luminex-laundry-before-preparation.jpg" alt="Laundry room before surface preparation, showing wall marks and repair areas" width="900" height="1200" loading="lazy" decoding="async"><figcaption><strong>Laundry room · Before preparation</strong>Existing wall marks and repair areas before painting preparation.</figcaption></figure>
-<figure><img src="images/luminex-room-wall-preparation.jpg" alt="Interior room with taped floor protection and unfinished wall surfaces prepared for painting" width="900" height="1200" loading="lazy" decoding="async"><figcaption><strong>Interior room · Work in progress</strong>Walls and flooring protected during an interior finishing and painting project.</figcaption></figure>
-</div></div><div class="gallery-note">Photos show genuine Luminex projects at different stages. Preparation photos are not presented as finished results.</div><div class="gallery-actions"><a class="btn light" href="https://calendly.com/tino-luminexpainting/30min" target="_blank" rel="noopener noreferrer">Book a Free Estimate</a><a class="gallery-alt" href="#estimate">Prefer an estimate request? Use our form →</a></div>
-  </div>
-</section>
+
 
 <section class="section" id="process">
   <div class="wrap process-grid">
@@ -341,12 +367,12 @@ fbq('track', 'PageView');
     <p>Residential interior painting · Primary areas: Concord &amp; Kannapolis, NC<br>
       <a href="tel:+17047875727">(704) 787-5727</a> · <a href="mailto:tino@luminexpainting.com">tino@luminexpainting.com</a><br>
       <a href="/partners.html">Local Service Partners</a><br>
-      Luxury in every brushstroke. · Interior inspiration imagery via Unsplash.
+      Luxury in every brushstroke.
     </p>
   </div>
 </footer>
 
-<nav class="lead-mobile" aria-label="Quick contact"><a href="tel:+17047875727">Call Luminex</a><a href="#estimate">Free Estimate</a></nav>
+<nav class="lead-mobile" aria-label="Quick contact"><a href="tel:+17047875727">Call</a><a href="sms:+17047875727" data-text-cta="mobile_bar">Text</a><a href="#estimate">Free Estimate</a></nav>
 
 
 </body>
