@@ -253,3 +253,6 @@
 
   showConfirmation();
 })();
+
+/* Shared optional Clarity loader for service pages. */
+(function(){if(document.querySelector('script[src*="/clarity.js"]'))return;var s=document.createElement("script");s.src="/clarity.js?v=20261211";s.async=true;document.head.appendChild(s)})();
