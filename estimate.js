@@ -66,6 +66,7 @@
         ['interior-painting-cost-cornelius-nc.html', 'Cornelius Cost Guide →'],
         ['interior-painting-cost-harrisburg-nc.html', 'Harrisburg Cost Guide →']
       ].forEach(([href, label]) => {
+        if (Array.from(guidesWrap.querySelectorAll('a')).some(link => link.getAttribute('href') === href)) return;
         const link = document.createElement('a');
         link.className = 'area-link';
         link.href = href;
@@ -73,7 +74,7 @@
         moreGuides.appendChild(link);
       });
 
-      guidesWrap.appendChild(moreGuides);
+      if (moreGuides.childElementCount) guidesWrap.appendChild(moreGuides);
     }
   }
 
@@ -238,6 +239,20 @@
         });
       }
     } catch (error) { console.warn('Luminex text click tracking failed', error); }
+  });
+
+  // Track booking intent, not a confirmed appointment.
+  document.addEventListener('click', event => {
+    const link = event.target.closest && event.target.closest('a[href]');
+    if (!link) return;
+    const url = new URL(link.href, location.href);
+    if (!(url.hostname === 'calendly.com' && url.pathname === '/tino-luminexpainting/30min') && !(url.origin === location.origin && /^\/book\/?$/.test(url.pathname))) return;
+    try {
+      if (typeof gtag === 'function') gtag('event', 'click_to_book', {
+        link_location: link.closest('.lead-mobile') ? 'mobile_bar' : link.closest('header') ? 'header' : link.closest('.hero') ? 'hero' : 'page',
+        page_path: location.pathname
+      });
+    } catch (error) { console.warn('Luminex booking click tracking failed', error); }
   });
 
   // The provider redirects here after submission. A pending request guards
